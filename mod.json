@@ -1,12 +1,12 @@
 {
-  "Name": "Mods.BattletechUCU.MechCommander.CampaignCoop",
+  "Name": "Mods.BattletechUCU.CampaignCoop",
   "Enabled": true,
   "Version": "2.4.4-5B",
-  "Description": "Seamless Campaign co-op for up to four players on BATTLETECH UCU (MechCommander). Invite friends with Steam's Invite to Game; they join on the ship or mid-battle. The host gives each seat its Mechs in COOP (Esc, or CAMPAIGN > COOP on the main menu); everyone has every ship screen, with check-out so no two players edit the same Mech or pilot. Co-op saves are the game's own saves. Works alone; install CareerCoop too for Career co-op, and MechCommander BattleLog to name each player in the battle log.",
+  "Description": "Seamless Campaign co-op for up to four players on BATTLETECH UCU (BattletechUCU). Invite friends with Steam's Invite to Game; they join on the ship or mid-battle. The host gives each seat its Mechs in COOP (Esc, or CAMPAIGN > COOP on the main menu); everyone has every ship screen, with check-out so no two players edit the same Mech or pilot. Co-op saves are the game's own saves. Works alone; install CareerCoop too for Career co-op, and BattletechUCU BattleLog to name each player in the battle log.",
   "Author": "mindattic",
-  "Website": "https://github.com/mindattic/Mods.BattletechUCU.MechCommander.CampaignCoop",
-  "DLL": "Mods.BattletechUCU.MechCommander.CampaignCoop.dll",
-  "DLLEntryPoint": "Mods.BattletechUCU.MechCommander.CampaignCoop.Main.Init",
+  "Website": "https://github.com/mindattic/Mods.BattletechUCU.CampaignCoop",
+  "DLL": "Mods.BattletechUCU.CampaignCoop.dll",
+  "DLLEntryPoint": "Mods.BattletechUCU.CampaignCoop.Main.Init",
   "DependsOn": [],
   "Settings": {
     "FixedLanceSplit": true,
