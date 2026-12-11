@@ -1,5 +1,16 @@
 # Changes
 
+## v2.4.5-5B (co-op fixes, 2026-12-10)
+- **Conversations:** a friend's conversation no longer stops at the first answer the host picks. UCU plays the host's choice on the friend's screen by clicking it for them, and the mod was swallowing that click.
+- **Saving always works in co-op:** on the ship and in battle, for the host and every friend, also while joining or after a dropped connection (UCU refused every save on a game that wasn't exactly the campaign host). The game's own rules for when to save still apply.
+- **Esc → LOAD keeps the party:** UCU ended the session before loading, so everyone was dropped. The load screen now opens straight away and the party follows the save.
+- **Join a battle any time:** a friend invited after a mission started is let in (up to four players), not only when the mission was launched alone.
+- **Dropped friends rejoin by themselves** (`AutoRejoin`): when the connection drops, their game rejoins the same Steam host from the main menu, trying for up to 5 minutes.
+- **No port forwarding or VPN:** Steam invites connect through Steam's relay; COOP → PLAYERS → INVITE shows the connection.
+- **Spectators never get a Mech:** the popup menu's ASSIGN MECHS changes the seat plan instead of handing a Mech to the next connected player.
+- **PARTY panel:** the players list works like BattleLog's window (shared code): transparent until pointed at, white outline and header on hover, drag to move (snaps to edges and corners), corner button, collapse to a PARTY tab; its own place on the main menu, the ship and in battle.
+- Cleanup: dead two-player code removed; the test project builds again; no build warnings.
+
 ## Renamed (2026-12-10)
 - The MechCommander part is gone from every name: the mod is now `Mods.BattletechUCU.CampaignCoop` (repo, folder, DLL, log, namespace) and the download `CampaignCoop.<UCU release>.zip`. Installing it removes the Mods.BattletechUCU.MechCommander.CampaignCoop folder.
 
