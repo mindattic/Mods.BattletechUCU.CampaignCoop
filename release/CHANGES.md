@@ -1,5 +1,9 @@
 # Changes
 
+## v2.4.6-5B (for UCU 2.4.6-5B, 2026-12-11)
+- Built for UCU 2.4.6-5B (a launcher and graphics release). Its game code was compared with 2.4.5-5B: nothing the mods use changed, so no code changed.
+- Includes the fix from the bug hunt: a friend can join a battle you launched even with `BattleSavesAreCoop` off.
+
 ## v2.4.5-5B (co-op fixes, 2026-12-10)
 - **Conversations:** a friend's conversation no longer stops at the first answer the host picks. UCU plays the host's choice on the friend's screen by clicking it for them, and the mod was swallowing that click.
 - **Saving always works in co-op:** on the ship and in battle, for the host and every friend, also while joining or after a dropped connection (UCU refused every save on a game that wasn't exactly the campaign host). The game's own rules for when to save still apply.
