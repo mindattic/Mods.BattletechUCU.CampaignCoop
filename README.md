@@ -74,7 +74,7 @@ COOP is one screen laid out like the game's Settings: tabs on the left, the chos
 - **PLAYERS**: the four **seats** (colour, who sits there, away or open, and its Mechs or Spectator), with SEAT 2-4 buttons for the host to move a friend; KICK (out of the party; they can come back on a new invite) and BAN (kept out of this campaign; unblock in BLOCKED PLAYERS) for each friend, each asking first; INVITE FRIEND.
 - **MECHS** is one page, **WHO PILOTS WHAT**: the four players (P1 is always the host) and what each has; then one row per Mech in the bay and per MechWarrior, each with one button showing whose it is (P1-P4, or NOBODY: anyone may work on it and the host pilots it). The host clicks it to give it to the next player; a friend clicks TAKE on a free one or GIVE BACK on their own. The lance follows: each lance slot goes to whoever has its Mech, else its MechWarrior. SHARE EVENLY deals the Mechs out to everyone here; CLEAR gives them all back to nobody. In battle the page lists the lance Mechs, and clicking a Mech's player hands it to the next one between Mech turns.
 - **CHEATS**: REPAIR ALL (ship), WIN MISSION (battle; pays the maximum).
-- **OPTIONS**: IMPERSONATE PLAYER, ACTING AS PLAYER 1-4, the players list on/off, the version.
+- **OPTIONS**: IMPERSONATE PLAYER, ACTING AS P1-P4, the players list on/off, the version.
 - **SELF TEST**: RUN SELF TEST checks inside the running game that co-op works: hooks in place, hosting, Steam lobby, COOP replacing MULTIPLAYER, the friend's ship access, one player per Mech and per MechWarrior (with Impersonate Player as the second player), UCU's own check-outs and story sharing, the lance split (each Mech to each of the four players), four players seated, seats kept when someone leaves and comes back, and that the party came back to the ship together after a mission. Run it on the ship and again in battle; results also go to the mod log. Only a real friend joining over Steam can't be checked alone.
 
 
@@ -88,11 +88,11 @@ The first page sums up the players and the lance (each Mech's pilot and Mech, wi
 - **CHEATS:**
   - **REPAIR ALL** (on the ship; host, or your friend with full access): asks first, then every Mech in the Mech Bay is fully repaired (structure, armour, components) at once and for free. Repairs already queued stay queued.
   - In battle (in co-op the host only), **WIN MISSION:** asks first, then completes every objective (primary and secondary) and wins the mission at the most the contract can pay: 100% of the C-Bills, salvage share and reputation. The after-action screens follow as normal. Your friend's game follows yours back to the ship.
-- **OPTIONS** (host): **IMPERSONATE PLAYER: ON/OFF**, the solo test (below), for this game session. With it on, **ACTING AS Player 1-4** chooses whose your refits, repairs, training and (in battle) orders count as, so you can try everything alone.
+- **OPTIONS** (host): **IMPERSONATE PLAYER: ON/OFF**, the solo test (below), for this game session. With it on, **ACTING AS P1-P4** chooses whose your refits, repairs, training and (in battle) orders count as, so you can try everything alone.
 
 ### No keys to learn
 
-Everything is done with the mouse. The PARTY panel (on screen whenever two players are in the game) moves, snaps to a corner and collapses by mouse, as above. Under the list, **COOP** opens the COOP window; in the solo test's battles, **PLAY AS PLAYER n** switches to the next pretend player (1 → 2 → 3 → 4 → 1). Hand-overs, WIN MISSION and everything else are buttons in the COOP window.
+Everything is done with the mouse. The PARTY panel (on screen whenever two players are in the game) moves, snaps to a corner and collapses by mouse, as above. Under the list, **COOP** opens the COOP window; in the solo test's battles, **PLAY AS Pn** switches to the next pretend player (P1 → P2 → P3 → P4 → P1). Hand-overs, WIN MISSION and everything else are buttons in the COOP window.
 
 ## Settings (`mod.json` → `Settings`)
 
@@ -134,9 +134,9 @@ Turn on **Esc → COOP → OPTIONS → IMPERSONATE PLAYER** (or set `"Impersonat
 
 You get three pretend players, **Player 2, 3 and 4 (impersonated)**, who start as spectators just like real friends.
 
-- **On the ship:** COOP → MECHS gives each Mech to any of the four players. OPTIONS → ACTING AS picks whose work your clicks count as: refit a Mech as Player 2, switch to Player 3 and try to change it (refused: checked out), and the same for training a MechWarrior.
+- **On the ship:** COOP → MECHS gives each Mech to any of the four players. OPTIONS → ACTING AS picks whose work your clicks count as: refit a Mech as P2, switch to P3 and try to change it (refused: checked out), and the same for training a MechWarrior.
 - **Lance screen:** the OWNER buttons follow the plan, e.g. **you, Player 2 (impersonated), Player 3 (impersonated), Player 4 (impersonated)**.
-- **In battle:** a popup explains the controls. You start as **Player 1**. The other players' Mechs are dimmed with their names on the portraits and can't be selected, just as your friends' Mechs look in a real co-op battle. Click **PLAY AS PLAYER 2** under the players list to become Player 2, again for Player 3, and so on round to Player 1, as often as you like within a turn. If nothing is selectable, the units left in this phase belong to another player: switch. COOP → MECHS hands a Mech to any pretend player; the border colours follow.
+- **In battle:** a popup explains the controls. You start as **P1**. The other players' Mechs are dimmed with their names on the portraits and can't be selected, just as your friends' Mechs look in a real co-op battle. Click **PLAY AS P2** under the players list to become Player 2, again for Player 3, and so on round to Player 1, as often as you like within a turn. If nothing is selectable, the units left in this phase belong to another player: switch. COOP → MECHS hands a Mech to any pretend player; the border colours follow.
 - **Saves:** the game's own, untouched by the mod; they load like any save.
 
 The battle itself is still single player, so this tests control and saving, not the network. Turn IMPERSONATE PLAYER off before playing with a friend (a real friend replaces the impersonated one anyway).
